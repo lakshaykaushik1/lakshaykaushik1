@@ -188,7 +188,10 @@ Project-based learning
 ## 🏆 Achievements Board
 
 <p align="center">
-  <img src="https://github-profile-trophy-liard-delta.vercel.app/?username=lakshaykaushik1&theme=tokyonight&no-frame=true&row=1&column=6"/>
+  <img src="https://img.shields.io/badge/Public%20Repos-16-blue?style=for-the-badge&logo=github" />
+  <img src="https://img.shields.io/badge/Total%20Stars-18-yellow?style=for-the-badge&logo=github" />
+  <img src="https://img.shields.io/badge/Followers-3-green?style=for-the-badge&logo=github" />
+  <img src="https://img.shields.io/badge/Experience-2%2B%20Years-orange?style=for-the-badge&logo=github" />
 </p>
 
 ---
