@@ -1,29 +1,220 @@
-<h1 align="center">Hi 👋, I'm Lakshay Kaushik</h1>
-<h3 align="center">"Founder @ Edu-Mentor AI | Secretary @ IoT Club DCE | CTO @ E-Cell DCE | Full-Stack Web Developer | B.Tech EEE Student at Dronacharya College of Engineering | Tech Enthusiast"</h3>
+<!-- 🔥 HERO BANNER -->
+<p align="center">
+  <img src="Banner.png" width="100%"/>
+</p>
 
-- 🔭 I’m currently working on [EduMentor-AI](https://edumentor-ai.netlify.app/)
+<!-- ⚡ NAME -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=54&pause=999999&color=22D3EE&center=true&vCenter=true&width=900&height=90&lines=Lakshay+Kaushik">
+</p>
 
-- 🌱 I’m currently learning **Data Science with Python**
+<!-- 💡 ROLE -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=26&pause=999999&color=818CF8&center=true&vCenter=true&width=850&height=40&lines=Full-Stack+Developer+%7C+Embedded+Systems+%7C+Tech+Leader">
+</p>
 
-- 👯 I’m looking to collaborate on the React, Next, Node, Vite Projects **Creating a Powerful 3D Portfolio**
+<!-- 🚀 INTRO -->
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=2800&pause=700&color=A78BFA&center=true&vCenter=true&width=850&lines=⚡+Building+Real+World+Systems;🔌+E-Waste+Detection+Project;🌐+Full-Stack+Applications;🚀+Engineering+Future+Tech">
+</p>
 
-- 🤝 I’m looking for help with [EduMentor-AI](https://edumentor-ai.netlify.app/)
+---
 
-- 👨‍💻 All of my projects are available at [Lakshay's Portfolio](https://lakshaykaushik.netlify.app/)
+<!-- 🧠 PROFILE -->
+<table>
+<tr>
+<td width="52%" valign="top">
 
-- 💬 Ask me about **Full-stack Web-dev, React, Node, Vite, Python, C, C++, and with their Data Structure**
+### 🧠 Profile
 
-- 📫 How to reach me **kaushik.lakshay.0000@gmail.com**
+<pre>
+👤 Lakshay Kaushik
+🎓 B.Tech EEE (DCE)
+💼 Full-Stack Dev | Embedded Systems
+📍 India 🇮🇳
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/codewithlakshay" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="codewithlakshay" height="30" width="40" /></a>
-<a href= "https://instagram.com/itz.kaushik12" target="blank">
-  <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="instagram" height="30" width="40" />
-</a>
-<a href="https://t.me/itzaaysuh" target="blank">
-  <img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/telegram.svg" alt="telegram" height="30" width="40" />
-</a></p>
+⚡ Focus:
+• Web Applications
+• Embedded + IoT Systems
+• Smart E-Waste Systems
+• AI + Automation
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://canvasjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/Hardik0307/Hardik0307/master/assets/canvasjs-charts.svg" alt="canvasjs" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://www.framer.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/framer/framer-icon.svg" alt="framer" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nativescript.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/nativescript.svg" alt="nativescript" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://nuxtjs.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/nuxtjs/nuxtjs-icon.svg" alt="nuxtjs" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>
+🎯 Mission:
+Build impactful real-world tech
+</pre>
+
+</td>
+
+<td width="48%" align="center">
+
+<img src="Banner.png" width="95%" style="border-radius:12px;"/>
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🏆 Achievements & Highlights
+
+<p align="center">
+  <img src="https://img.shields.io/badge/IITGN-Makerspace%20Summit%20Winner-0D1117?style=for-the-badge&logo=academia&logoColor=22D3EE"/>
+  <img src="https://img.shields.io/badge/Innovation-Wireless%20Electricity%20Project-0D1117?style=for-the-badge&logo=lightning&logoColor=FACC15"/>
+</p>
+
+<p align="center">
+  🥇 Winner — <b>Indian Academia Makerspace Summit</b> @ IIT Gandhinagar  
+  <br>
+  ⚡ Built a <b>Wireless Electricity Transmission System</b> using inductive coupling
+</p>
+
+---
+
+## 📦 Featured Repositories
+
+<p align="center">
+  <a href="https://github.com/lakshaykaushik1/EduMentor-AI">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=lakshaykaushik1&repo=EduMentor-AI&theme=tokyonight&hide_border=true&border_radius=12"/>
+  </a>
+  <a href="https://github.com/lakshaykaushik1/AI-Resume-Maker">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=lakshaykaushik1&repo=AI-Resume-Maker&theme=tokyonight&hide_border=true&border_radius=12"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/lakshaykaushik1/Real-time-fraud-detection">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=lakshaykaushik1&repo=Real-time-fraud-detection&theme=tokyonight&hide_border=true&border_radius=12"/>
+  </a>
+  <a href="https://github.com/lakshaykaushik1/JARV-X">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=lakshaykaushik1&repo=JARV-X&theme=tokyonight&hide_border=true&border_radius=12"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/lakshaykaushik1/Full-Stack">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=lakshaykaushik1&repo=Full-Stack&theme=tokyonight&hide_border=true&border_radius=12"/>
+  </a>
+  <a href="https://github.com/lakshaykaushik1/My_Portfolio">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=lakshaykaushik1&repo=My_Portfolio&theme=tokyonight&hide_border=true&border_radius=12"/>
+  </a>
+</p>
+
+---
+
+## 🚀 Featured Work
+
+<table>
+<tr>
+<td width="50%">
+
+### ⚡ Wireless Electricity System
+<pre>
+Inductive power transfer
+Coil-based transmission
+Wireless lighting demo
+Prototype build
+</pre>
+
+</td>
+
+<td width="50%">
+
+### ♻️ E-Waste System
+<pre>
+Smart classification
+Arduino integration
+Real-time tracking
+Future app expansion
+</pre>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+
+### 🎮 Cricket Game
+<pre>
+Game logic engine
+Score tracking
+User interaction
+Scalable design
+</pre>
+
+</td>
+
+<td width="50%">
+
+### 🌐 Web Course
+<pre>
+HTML CSS JS
+Beginner → Advanced
+Project-based learning
+</pre>
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🛠️ Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,c,python,js,react,next,node,html,css,tailwind,arduino,git,github,figma,blender&perline=8" />
+</p>
+
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=lakshaykaushik1&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=lakshaykaushik1&theme=tokyonight&hide_border=true&border_radius=12"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lakshaykaushik1&layout=compact&theme=tokyonight&hide_border=true&border_radius=12"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=lakshaykaushik1&theme=tokyo-night&hide_border=true"/>
+</p>
+
+---
+
+## 🏆 Achievements Board
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=lakshaykaushik1&theme=tokyonight&no-frame=true&row=1&column=6"/>
+</p>
+
+---
+
+## 🌐 Connect
+
+<p align="center">
+  <a href="https://linkedin.com/in/codewithlakshay">
+    <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=60A5FA"/>
+  </a>
+  <a href="https://instagram.com/itz.kaushik12">
+    <img src="https://img.shields.io/badge/Instagram-0D1117?style=for-the-badge&logo=instagram&logoColor=F472B6"/>
+  </a>
+  <a href="mailto:kaushik.lakshay.0000@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-0D1117?style=for-the-badge&logo=gmail&logoColor=F472B6"/>
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=lakshaykaushik1&style=for-the-badge&color=A78BFA"/>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:1a1a2e&height=120&section=footer"/>
+</p>
+
+<p align="center">
+  ⚡ <b>“Engineering reality through code & circuits.”</b>
+</p>
