@@ -47,7 +47,7 @@ Build impactful real-world tech
 
 <td width="48%" align="center">
 
-<img src="Banner.png" width="95%" style="border-radius:12px;"/>
+<img src="gif-banner.gif" width="95%" style="border-radius:12px;"/>
 
 </td>
 </tr>
