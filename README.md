@@ -1,8 +1,3 @@
-<!-- 🔥 HERO BANNER -->
-<p align="center">
-  <img src="Banner.png" width="100%"/>
-</p>
-
 <!-- ⚡ NAME -->
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=54&pause=999999&color=22D3EE&center=true&vCenter=true&width=900&height=90&lines=Lakshay+Kaushik">
@@ -15,7 +10,7 @@
 
 <!-- 🚀 INTRO -->
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=2800&pause=700&color=A78BFA&center=true&vCenter=true&width=850&lines=⚡+Building+Real+World+Systems;🔌+E-Waste+Detection+Project;🌐+Full-Stack+Applications;🚀+Engineering+Future+Tech">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=2800&pause=700&color=A78BFA&center=true&vCenter=true&width=850&lines=⚡+Building+Real+World+Systems;🔌+Wireless+Electricity+Innovation;🌐+Full-Stack+Applications;🚀+Engineering+Future+Tech">
 </p>
 
 ---
@@ -36,7 +31,7 @@
 ⚡ Focus:
 • Web Applications
 • Embedded + IoT Systems
-• Smart E-Waste Systems
+• Wireless Power Systems
 • AI + Automation
 
 🎯 Mission:
@@ -47,7 +42,7 @@ Build impactful real-world tech
 
 <td width="48%" align="center">
 
-<img src="gif-banner.gif" width="95%" style="border-radius:12px;"/>
+<img src="Banner.png" width="95%" style="border-radius:12px;"/>
 
 </td>
 </tr>
@@ -55,17 +50,28 @@ Build impactful real-world tech
 
 ---
 
-## 🏆 Achievements & Highlights
+## 🏆 Achievements
 
 <p align="center">
-  <img src="https://img.shields.io/badge/IITGN-Makerspace%20Summit%20Winner-0D1117?style=for-the-badge&logo=academia&logoColor=22D3EE"/>
-  <img src="https://img.shields.io/badge/Innovation-Wireless%20Electricity%20Project-0D1117?style=for-the-badge&logo=lightning&logoColor=FACC15"/>
+  <img src="https://img.shields.io/badge/IITGN-Makerspace%20Summit%20Winner-111827?style=for-the-badge&logo=academia&logoColor=22D3EE"/>
 </p>
 
 <p align="center">
-  🥇 Winner — <b>Indian Academia Makerspace Summit</b> @ IIT Gandhinagar  
+  🥇 Winner — <b>Indian Academia Makerspace Summit</b>  
   <br>
-  ⚡ Built a <b>Wireless Electricity Transmission System</b> using inductive coupling
+  📍 IIT Gandhinagar  
+</p>
+
+---
+
+## ⚡ Innovation Highlight
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Wireless%20Electricity-Experimental%20Project-111827?style=for-the-badge&logo=lightning&logoColor=FACC15"/>
+</p>
+
+<p align="center">
+  Built a <b>Wireless Electricity Transmission System</b> using inductive coupling  
 </p>
 
 ---
@@ -107,12 +113,12 @@ Build impactful real-world tech
 <tr>
 <td width="50%">
 
-### ⚡ Wireless Electricity System
+### ⚡ Wireless Electricity
 <pre>
 Inductive power transfer
-Coil-based transmission
+Coil-based system
 Wireless lighting demo
-Prototype build
+Prototype testing
 </pre>
 
 </td>
@@ -135,10 +141,10 @@ Future app expansion
 
 ### 🎮 Cricket Game
 <pre>
-Game logic engine
+Game engine logic
 Score tracking
 User interaction
-Scalable design
+Expandable design
 </pre>
 
 </td>
@@ -177,16 +183,12 @@ Project-based learning
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lakshaykaushik1&layout=compact&theme=tokyonight&hide_border=true&border_radius=12"/>
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=lakshaykaushik1&theme=tokyo-night&hide_border=true"/>
-</p>
-
 ---
 
 ## 🏆 Achievements Board
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=lakshaykaushik1&theme=tokyonight&no-frame=true&row=1&column=6"/>
+  <img src="https://github-profile-trophy-liard-delta.vercel.app/?username=lakshaykaushik1&theme=tokyonight&no-frame=true&row=1&column=6"/>
 </p>
 
 ---
@@ -195,13 +197,13 @@ Project-based learning
 
 <p align="center">
   <a href="https://linkedin.com/in/codewithlakshay">
-    <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=60A5FA"/>
+    <img src="https://img.shields.io/badge/LinkedIn-111827?style=for-the-badge&logo=linkedin&logoColor=60A5FA"/>
   </a>
   <a href="https://instagram.com/itz.kaushik12">
-    <img src="https://img.shields.io/badge/Instagram-0D1117?style=for-the-badge&logo=instagram&logoColor=F472B6"/>
+    <img src="https://img.shields.io/badge/Instagram-111827?style=for-the-badge&logo=instagram&logoColor=F472B6"/>
   </a>
   <a href="mailto:kaushik.lakshay.0000@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-0D1117?style=for-the-badge&logo=gmail&logoColor=F472B6"/>
+    <img src="https://img.shields.io/badge/Gmail-111827?style=for-the-badge&logo=gmail&logoColor=F472B6"/>
   </a>
 </p>
 
@@ -209,10 +211,6 @@ Project-based learning
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=lakshaykaushik1&style=for-the-badge&color=A78BFA"/>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:1a1a2e&height=120&section=footer"/>
 </p>
 
 <p align="center">
