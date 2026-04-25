@@ -29,10 +29,10 @@
 📍 India 🇮🇳
 
 ⚡ Focus:
-• Web Applications
-• Embedded + IoT Systems
-• Wireless Power Systems
-• AI + Automation
+- Web Applications
+- Embedded + IoT Systems
+- Wireless Power Systems
+- AI + Automation
 
 🎯 Mission:
 Build impactful real-world tech
@@ -53,7 +53,7 @@ Build impactful real-world tech
 ## 🏆 Achievements
 
 <p align="center">
-  <img src="https://img.shields.io/badge/IITGN-Makerspace%20Summit%20Winner-111827?style=for-the-badge&logo=academia&logoColor=22D3EE"/>
+  <img src="https://img.shields.io/badge/IITGN-Makerspace%20Summit%20Winner-0D9488?style=for-the-badge&logo=academia&logoColor=white"/>
 </p>
 
 <p align="center">
@@ -67,7 +67,7 @@ Build impactful real-world tech
 ## ⚡ Innovation Highlight
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Wireless%20Electricity-Experimental%20Project-111827?style=for-the-badge&logo=lightning&logoColor=FACC15"/>
+  <img src="https://img.shields.io/badge/Wireless%20Electricity-Experimental%20Project-D97706?style=for-the-badge&logo=lightning&logoColor=white"/>
 </p>
 
 <p align="center">
@@ -175,12 +175,12 @@ Project-based learning
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=lakshaykaushik1&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=lakshaykaushik1&theme=tokyonight&hide_border=true&border_radius=12"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=lakshaykaushik1&show_icons=true&theme=transparent&hide_border=true&border_radius=12&title_color=22D3EE&icon_color=818CF8&text_color=A78BFA"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=lakshaykaushik1&theme=transparent&hide_border=true&border_radius=12&ring=22D3EE&fire=818CF8&currStreakLabel=A78BFA"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lakshaykaushik1&layout=compact&theme=tokyonight&hide_border=true&border_radius=12"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lakshaykaushik1&layout=compact&theme=transparent&hide_border=true&border_radius=12&title_color=22D3EE&text_color=A78BFA"/>
 </p>
 
 ---
@@ -188,10 +188,10 @@ Project-based learning
 ## 🏆 Achievements Board
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Public%20Repos-16-blue?style=for-the-badge&logo=github" />
-  <img src="https://img.shields.io/badge/Total%20Stars-18-yellow?style=for-the-badge&logo=github" />
-  <img src="https://img.shields.io/badge/Followers-3-green?style=for-the-badge&logo=github" />
-  <img src="https://img.shields.io/badge/Experience-2%2B%20Years-orange?style=for-the-badge&logo=github" />
+  <img src="https://img.shields.io/badge/Public%20Repos-16-1D4ED8?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Total%20Stars-18-D97706?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Followers-3-0D9488?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Experience-2%2B%20Years-7C3AED?style=for-the-badge&logo=github&logoColor=white" />
 </p>
 
 ---
@@ -200,13 +200,13 @@ Project-based learning
 
 <p align="center">
   <a href="https://linkedin.com/in/codewithlakshay">
-    <img src="https://img.shields.io/badge/LinkedIn-111827?style=for-the-badge&logo=linkedin&logoColor=60A5FA"/>
+    <img src="https://img.shields.io/badge/LinkedIn-1D4ED8?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="https://instagram.com/itz.kaushik12">
-    <img src="https://img.shields.io/badge/Instagram-111827?style=for-the-badge&logo=instagram&logoColor=F472B6"/>
+    <img src="https://img.shields.io/badge/Instagram-E1306C?style=for-the-badge&logo=instagram&logoColor=white"/>
   </a>
   <a href="mailto:kaushik.lakshay.0000@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-111827?style=for-the-badge&logo=gmail&logoColor=F472B6"/>
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
 </p>
 
@@ -217,5 +217,5 @@ Project-based learning
 </p>
 
 <p align="center">
-  ⚡ <b>“Engineering reality through code & circuits.”</b>
+  ⚡ <b>"Engineering reality through code & circuits."</b>
 </p>
