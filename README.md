@@ -30,6 +30,7 @@
 
 ⚡ Focus:
 - Web Applications
+- Conducting Research
 - Embedded + IoT Systems
 - Wireless Power Systems
 - AI + Automation
